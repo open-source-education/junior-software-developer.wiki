@@ -1,0 +1,5 @@
+- A college degree isn't required for a job at Tesla — and Apple, Google, and Netflix don't require employees to have 4-year degrees either
+- There's no need even to have a college degree at all, or even high school. Musk said after being asked whether he considered which college a job applicant attended when evaluating a prospective Tesla employee: If somebody graduated from a great university, that may be an indication that they will be capable of great things, but it's not necessarily the case. If you look at, say, people like Bill Gates or Larry Ellison, Steve Jobs, these guys didn't graduate from college, but if you had a chance to hire them, of course that would be a good idea.
+- If there's a track record of exceptional achievement, then it's likely that that will continue into the future.
+
+![elon-musk-quotes](https://i.ibb.co/K5twJ9z/elon-musk-quotes.png)
